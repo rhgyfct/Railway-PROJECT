@@ -1,0 +1,21 @@
+----------------------------------------------------------------------
+                   JOURNEY CUM RESERVATOIN TICKET          28-09-2025
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                           INDIAN RAILWAY
+                          ~~~~~~~~~~~~~~~~
+PNR: 9468621196   TRAIN NO:   12281        JOURNEY DATE:    9/28/25
+CLASS: 1AC    FROM: CHENNAI CENTRAL   TO: HAWRAH JN.     
+----------------------------------------------------------------------
+Sno       Coach      Birth    Seat    Gender       Age
+
+ 1.         A3        SU       10        M          19
+
+
+
+
+
+
+----------------------------------------------------------------------
+Fare: Rs. 502 + 0 = 502 only/-              
+BRD AT:  16:36 IST
+                 HAVE A SAFE AND COMFORTABLE JOURNEY
